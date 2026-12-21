@@ -5,3 +5,8 @@ reviews:
     allow_author_approval: false
     max_merge_risk: low
   fail_commit_status: true
+  pre_merge_checks:
+    custom_checks:
+      - name: "No new source modules"
+        instructions: "Fail this check if the pull request adds or modifies any file under the src/ directory."
+        mode: error
