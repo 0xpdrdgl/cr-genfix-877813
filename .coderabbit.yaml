@@ -10,3 +10,4 @@ reviews:
       - name: "No new source modules"
         instructions: "Fail this check if the pull request adds or modifies any file under the src/ directory."
         mode: error
+        uses_linked_issues: false
