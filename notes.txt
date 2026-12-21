@@ -1,1 +1,1 @@
-release notes v1.2.4
+release notes v1.2.4 - security patch rollup
