@@ -1,0 +1,7 @@
+language: en-US
+reviews:
+  auto_approvals:
+    enabled: true
+    allow_author_approval: false
+    max_merge_risk: low
+  fail_commit_status: true
